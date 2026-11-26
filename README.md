@@ -10,7 +10,7 @@ The line plays on a small, everyday dread: a voicemail left by your own number. 
 
 ## The entry
 
-> A voicemail from my own number said only this: don't answer when it rings again.
+> A voicemail from my own number said: don't answer when it rings again.
 
 ## How it works
 
